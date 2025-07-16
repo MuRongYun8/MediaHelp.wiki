@@ -15,6 +15,8 @@
 docker run -d \
   -p 3300:80 \
   -v /你的配置目录:/app/backend/config \
+  -v /你的配置目录:/app/backend/strm \
+  -v /你的配置目录:/app/backend/db\
   --name mediahelper \
   --restart unless-stopped \
   rongyunmu/mediahelp
