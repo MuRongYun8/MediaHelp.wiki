@@ -11,13 +11,28 @@
 
 # 安装指南
 支持docker安装
-``` bash
+```bash
 docker run -d \
   -p 3300:80 \
-  -v /你的配置目录:/app/backend/config \
+  -p 8091:8091 \
+  -v /你的配置目录:/app/backend/db \
   -v /你的配置目录:/app/backend/strm \
-  -v /你的配置目录:/app/backend/db\
   --name mediahelper \
   --restart unless-stopped \
   rongyunmu/mediahelp
+```
+
+```yaml
+version: '3.8'
+services:
+  mediahelper:
+    image: rongyunmu/mediahelp
+    container_name: mediahelper
+    restart: unless-stopped
+    ports:
+      - "3300:80"     # 网页访问端口
+      - "8091:8091"   # 后端服务端口
+    volumes:
+      - /你的配置目录:/app/backend/db        # 数据库存储
+      - /你的配置目录:/app/backend/strm      # strm存储
 ```
