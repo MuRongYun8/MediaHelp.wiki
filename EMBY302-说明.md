@@ -16,4 +16,12 @@
 ### 3. 其他STRM链接
 - 如果strm文件里的链接地址是外网请求且是302类型：走302通道播放
 
+<img width="822" height="1067" alt="image" src="https://github.com/user-attachments/assets/fe87dd31-0df0-4cd6-99d8-5c9ea9e0d44b" />
+
+### STRM任务配置说明:
+- ip 默认127.0.0.1 不需要改，除非你用的不是我的302系统，那就按需求更改
+- port 默认8091 同上
+- 目录规则映射，前面是你docker运行运行时映射的strm目录作为根目录参照，后面是你选择需要映射的云盘目录
+比如
+
 如有任何疑问，欢迎反馈！
