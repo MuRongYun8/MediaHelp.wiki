@@ -25,9 +25,9 @@
 比如 上图 /电视剧 会在docker映射的目录strm目录内 生成电视剧的目录来对应选择的云盘路劲/媒体库/电视剧目录的 所有文件及目录结构。
 
 ## 302使用说明
-1.去系统设置配置好emby 和apikey
-2.去strm生成strm 不搞修改参数
-3.把你生成好的strm添加到你的emby媒体库中
-4.打开你运行docker是映射的8091端口 http://ip:8091 然后就可以打开emby 在这个端口播放会智能302 详细规则说明 https://github.com/JieWSOFT/MediaHelp/wiki/EMBY302-%E8%AF%B4%E6%98%8E
+- 1.去系统设置配置好emby 和apikey
+- 2.去strm生成strm 不搞修改参数
+- 3.把你生成好的strm添加到你的emby媒体库中
+- 4.打开你运行docker是映射的8091端口 http://ip:8091 然后就可以打开emby 在这个端口播放会智能302 详细规则说明 https://github.com/JieWSOFT/MediaHelp/wiki/EMBY302-%E8%AF%B4%E6%98%8E
 
 如有任何疑问，欢迎反馈！
