@@ -138,13 +138,13 @@ MediaHelpPro支持两种STRM任务类型：
 2. 导航至：**定时任务 → STRM生成**
 3. 点击"添加任务"按钮
 
-<img width="1200" alt="STRM任务列表" src="https://via.placeholder.com/1200x600/667EEA/FFFFFF?text=STRM%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8" />
+<img width="1431" height="1074" alt="image" src="https://github.com/user-attachments/assets/dd8cccf9-f1a7-441b-b1e4-fad357c77c71" />
 
 #### 第2步：选择任务类型
 
 在弹出的对话框中，选择任务类型：
 
-<img width="600" alt="创建STRM任务" src="https://via.placeholder.com/600x400/4ECDC4/FFFFFF?text=%E5%88%9B%E5%BB%BFSTRM%E4%BB%BB%E5%8A%A1" />
+<img width="870" height="342" alt="image" src="https://github.com/user-attachments/assets/5a3096dc-7991-4e3c-9af5-f91d605dd07a" />
 
 **云盘STRM同步**：
 - 选择"云盘 STRM 同步"
@@ -174,8 +174,6 @@ MediaHelpPro支持两种STRM任务类型：
 ### 创建成功
 
 任务创建成功后，会在列表中显示任务卡片：
-
-<img width="1200" alt="任务卡片" src="https://via.placeholder.com/1200x400/1ABC9C/FFFFFF?text=%E4%BB%BB%E5%8A%A1%E5%8D%A1%E7%89%87" />
 
 **任务卡片信息**：
 - 任务名称（云盘账号名称或"OpenList STRM 同步"）
@@ -216,16 +214,12 @@ Emby扫描：/mnt/strm/ (Emby媒体库路径)
 
 在任务卡片中，找到"目录映射"区域，点击"添加映射"按钮。
 
-<img width="800" alt="添加路径映射" src="https://via.placeholder.com/800x300/3498DB/FFFFFF?text=%E6%B7%BB%E5%8A%A0%E8%B7%AF%E5%BE%84%E6%98%A0%E5%B0%84" />
-
 ##### 第2步：填写本地路径
 
 **本地STRM路径**：填写STRM文件的存储目录
 
 **示例**：
-- Windows: `D:\strm\movies`
-- Linux/Mac: `/mnt/strm/movies`
-- Docker: `/strm/movies`（容器内路径）
+- Docker: `/movies`（容器内路径）
 
 **注意事项**：
 - 路径必须存在且有写入权限
@@ -239,8 +233,6 @@ Emby扫描：/mnt/strm/ (Emby媒体库路径)
 1. 浏览云盘目录结构
 2. 找到要同步的视频目录
 3. 点击目录选择
-
-<img width="700" alt="云盘目录选择" src="https://via.placeholder.com/700x500/9B59B6/FFFFFF?text=%E4%BA%91%E7%9B%98%E7%9B%AE%E5%BD%95%E9%80%89%E6%8B%A9" />
 
 **云盘路径**会自动填充，例如：`/电影/2024`
 
@@ -256,33 +248,33 @@ Emby扫描：/mnt/strm/ (Emby媒体库路径)
 
 **示例1：单个电影目录**
 ```
-本地STRM路径：/mnt/strm/movies
+本地STRM路径：/movies
 云盘路径：/电影
 ```
 
 **示例2：多个分类目录**
 ```
 映射1：
-  本地STRM路径：/mnt/strm/movies
+  本地STRM路径：/movies
   云盘路径：/电影
   
 映射2：
-  本地STRM路径：/mnt/strm/tvshows
+  本地STRM路径：/tvshows
   云盘路径：/电视剧
   
 映射3：
-  本地STRM路径：/mnt/strm/anime
+  本地STRM路径：/anime
   云盘路径：/动漫
 ```
 
 **示例3：年份分类**
 ```
 映射1：
-  本地STRM路径：/mnt/strm/movies/2024
+  本地STRM路径：/movies/2024
   云盘路径：/电影/2024
   
 映射2：
-  本地STRM路径：/mnt/strm/movies/2023
+  本地STRM路径：/movies/2023
   云盘路径：/电影/2023
 ```
 
@@ -323,10 +315,10 @@ OpenList映射配置更简单：
   /综艺/
 
 映射配置：
-  /mnt/strm/movies → /电影
-  /mnt/strm/tvshows → /电视剧
-  /mnt/strm/anime → /动漫
-  /mnt/strm/variety → /综艺
+  /movies → /电影
+  /tvshows → /电视剧
+  /anime → /动漫
+  /variety → /综艺
 
 Emby媒体库：
   电影库：/mnt/strm/movies
@@ -376,8 +368,6 @@ Emby媒体库：
 ### 任务配置项
 
 创建任务后，可以在任务卡片中修改以下配置：
-
-<img width="1000" alt="任务配置" src="https://via.placeholder.com/1000x600/E74C3C/FFFFFF?text=%E4%BB%BB%E5%8A%A1%E9%85%8D%E7%BD%AE" />
 
 #### 基础配置
 
