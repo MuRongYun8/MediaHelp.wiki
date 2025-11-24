@@ -17,6 +17,8 @@ docker run -d \
   -p 8091:8091 \
   -v /你的配置目录:/app/backend/db \
   -v /你的配置目录:/app/backend/strm \
+  -v /你的日志目录:/app/backend/logs \
+  -v /你的字体目录:/app/backend/utils/library_poster/font \
   --name mediahelper \
   --restart unless-stopped \
   rongyunmu/mediahelp
@@ -35,4 +37,6 @@ services:
     volumes:
       - /你的配置目录:/app/backend/db        # 数据库存储
       - /你的配置目录:/app/backend/strm      # strm存储
+      - /你的日志目录:/app/backend/logs      #日志目录
+      - /你的字体目录:/app/backend/utils/library_poster/font  #字体目录
 ```
